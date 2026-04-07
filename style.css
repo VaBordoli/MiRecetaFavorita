@@ -1,0 +1,36 @@
+h1 {
+    color: rgb(168, 119, 13); font-family: 'Franklin Gothic';
+      font-size: 40px;
+      text-align: center;
+      transition: color 0.3s ease;
+  
+  
+  }
+  h1:hover {
+      color: rgba(216, 50, 188, 0.651);
+    }
+  p { font-family: 'Times New Roman';
+      font-size: 25px;
+      color: rgba(0, 0, 0, 0.418);
+  }
+  img {
+      width: 175; height: auto;
+      text-align: center;
+  }
+  body {
+      background-color: rgb(235, 198, 142);
+    }
+    ul {
+      list-style-type: circle;
+      color: magenta;
+    }
+    li {
+      font-family: 'Times New Roman';
+      font-size: 25px;
+      color: rgba(0, 0, 0, 0.418);
+    }
+  
+  
+  
+  
+  
